@@ -2,7 +2,7 @@
 
 An interactive web presentation showcasing **CardForest**, an AI-powered collectible research platform that combines machine learning, market analytics, and modern web technologies to assist collectors in making research-backed purchasing decisions.
 
-https://jordanmy3rs.github.io/cardforest-presentation/
+https://jordanmy3rs.github.io/CardForest-presentation/
 
 ---
 
@@ -72,7 +72,7 @@ Current development of the application focuses on:
 ## Repository Structure
 
 ```
-cardforest-presentation/
+CardForest-presentation/
 │
 ├── assets/
 ├── screenshots/
