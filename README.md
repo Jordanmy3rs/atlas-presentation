@@ -1,16 +1,16 @@
-# Atlas Presentation
+# CardForest Presentation
 
-An interactive web presentation showcasing **Atlas**, an AI-powered collectible research platform that combines machine learning, market analytics, and modern web technologies to assist collectors in making research-backed purchasing decisions.
+An interactive web presentation showcasing **CardForest**, an AI-powered collectible research platform that combines machine learning, market analytics, and modern web technologies to assist collectors in making research-backed purchasing decisions.
 
-https://jordanmy3rs.github.io/atlas-presentation/
+https://jordanmy3rs.github.io/cardforest-presentation/
 
 ---
 
 ## Overview
 
-Atlas was developed as a proof of concept demonstrating how artificial intelligence can be applied to collectible market research.
+CardForest was developed as a proof of concept demonstrating how artificial intelligence can be applied to collectible market research.
 
-Rather than functioning as a traditional price guide, Atlas combines multiple market indicators—including pricing, grading population data, sales activity, and historical trends—to generate research-driven recommendations through a machine learning model.
+Rather than functioning as a traditional price guide, CardForest combines multiple market indicators—including pricing, grading population data, sales activity, and historical trends—to generate research-driven recommendations through a machine learning model.
 
 This repository contains the interactive presentation created to demonstrate the project, its architecture, and its long-term vision.
 
@@ -29,7 +29,7 @@ This repository contains the interactive presentation created to demonstrate the
 
 ---
 
-## Atlas Technology Stack
+## CardForest Technology Stack
 
 ### Frontend
 
@@ -56,7 +56,7 @@ This repository contains the interactive presentation created to demonstrate the
 
 ## Current Project Status
 
-The presentation represents Atlas as a proof of concept.
+The presentation represents CardForest as a proof of concept.
 
 Current development of the application focuses on:
 
@@ -72,7 +72,7 @@ Current development of the application focuses on:
 ## Repository Structure
 
 ```
-atlas-presentation/
+cardforest-presentation/
 │
 ├── assets/
 ├── screenshots/
@@ -89,7 +89,7 @@ atlas-presentation/
 
 > **Price is history. Value is research.**
 
-Atlas is built around the idea that historical prices alone are not enough to evaluate a collectible. By combining machine learning with market intelligence, Atlas aims to provide collectors with more informed, transparent, and research-driven decision support.
+CardForest is built around the idea that historical prices alone are not enough to evaluate a collectible. By combining machine learning with market intelligence, CardForest aims to provide collectors with more informed, transparent, and research-driven decision support.
 
 ---
 
